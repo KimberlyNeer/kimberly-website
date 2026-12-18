@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After publishing, replace the address below with your live site address.
+Sitemap: https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/sitemap.xml

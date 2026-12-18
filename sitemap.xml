@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-GITHUB-USERNAME with your GitHub username after publishing. Add a line for each new case study or article. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/approach.html</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/work.html</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/insights.html</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/about.html</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/contact.html</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/case-study.html?id=founder-led-to-repeatable-sales</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/case-study.html?id=partnerships-as-a-revenue-channel</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/case-study.html?id=commercial-operating-rhythm</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/article.html?slug=five-questions-before-your-next-sales-hire</loc></url>
+  <url><loc>https://YOUR-GITHUB-USERNAME.github.io/kimberly-website/article.html?slug=partnerships-are-a-revenue-channel</loc></url>
+</urlset>
